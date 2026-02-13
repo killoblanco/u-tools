@@ -1,0 +1,53 @@
+MIT License
+
+Copyright (c) 2026 Universidad Tools
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER:
+
+This skill is an educational tool designed to assist with understanding and
+applying APA (American Psychological Association) format guidelines. While
+every effort has been made to ensure accuracy and alignment with the 7th
+edition of the APA Publication Manual:
+
+1. This software does NOT replace the official APA Publication Manual.
+2. Always consult the official APA manual for authoritative guidance.
+3. Institutions may have specific requirements that differ from standard APA.
+4. The authors assume no liability for academic consequences resulting from
+   the use of this software.
+5. Users are responsible for verifying all formatting and citations against
+   official APA guidelines and institutional requirements.
+
+The APA name and APA Publication Manual are trademarks of the American
+Psychological Association. This software is an independent educational tool
+and is not affiliated with, endorsed by, or sponsored by the American
+Psychological Association.
+
+Source Information:
+
+This skill incorporates information from publicly available sources including:
+- Official APA Style website (https://apastyle.apa.org)
+- normas-apa.org educational website (https://normas-apa.org)
+- APA Publication Manual, 7th Edition guidelines
+
+All information is provided for educational purposes under fair use principles.
+Users should always refer to primary sources for authoritative guidance.
