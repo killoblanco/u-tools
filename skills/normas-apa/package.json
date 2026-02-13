@@ -1,0 +1,110 @@
+{
+  "name": "@killoblanco/normas-apa-skill",
+  "version": "1.0.0",
+  "description": "Skill especializado en Normas APA 7ma edición para GitHub Copilot y agentes de IA",
+  "main": "SKILL.md",
+  "type": "module",
+  "keywords": [
+    "apa",
+    "normas-apa",
+    "apa-style",
+    "academic-writing",
+    "citations",
+    "references",
+    "formatting",
+    "github-copilot",
+    "ai-skill",
+    "education",
+    "research",
+    "bibliography",
+    "7th-edition",
+    "spanish",
+    "español"
+  ],
+  "author": {
+    "name": "Kamilo Vasquez",
+    "url": "https://github.com/killoblanco"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/killoblanco/u-tools/normas-apa-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/killoblanco/u-tools/normas-apa-skill/issues"
+  },
+  "homepage": "https://github.com/killoblanco/u-tools/normas-apa-skill#readme",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE.txt",
+    "references/"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "skill": {
+    "name": "normas-apa",
+    "version": "1.0.0",
+    "edition": "7th",
+    "language": "es",
+    "compatibility": {
+      "github-copilot": true,
+      "ai-agents": true,
+      "vscode": true
+    },
+    "categories": [
+      "academic-writing",
+      "documentation",
+      "education",
+      "research"
+    ],
+    "features": [
+      "Document formatting",
+      "In-text citations",
+      "Reference generation",
+      "Style guidelines",
+      "Special cases support",
+      "Bilingual examples (Spanish/English)"
+    ],
+    "coverage": {
+      "formato": "Complete",
+      "estructura": "Complete",
+      "citas": "Complete",
+      "referencias": "Complete",
+      "escritura": "Complete",
+      "casos-especiales": "Complete"
+    },
+    "updates": [
+      {
+        "version": "1.0.0",
+        "date": "2026-02-12",
+        "changes": [
+          "Initial release",
+          "Complete APA 7th edition coverage",
+          "6 reference documentation files",
+          "Special cases: AI, social media, podcasts",
+          "Bilingual support (Spanish primary, English examples)"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "echo \"No tests defined for documentation skill\"",
+    "validate": "echo \"Validating skill structure...\" && test -f SKILL.md && test -d references"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "metadata": {
+    "source": "https://normas-apa.org",
+    "basedon": "APA Publication Manual 7th Edition (2019)",
+    "last_updated": "2026-02-12",
+    "pages_extracted": 52,
+    "language_primary": "Spanish",
+    "language_secondary": "English"
+  }
+}
